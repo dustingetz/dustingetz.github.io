@@ -1,3 +1,5 @@
+- The top risk of almost any project is "The Plan Was Wrong All Along." This framework is a way of thinking that directly
+-
 - Plans have a few purposes:
 	- (1) work out contingencies and what-if scenarios
 	- (2) **determine if the plan itself is wrong**
@@ -24,4 +26,10 @@
 		- explains what you're doing
 		- simple enough that anyone can understand
 		- and they can understand their role in the plan
-		  public:: true
+-
+- Quotes about planning:
+	- "No plan survives first contact with the enemy." (Helmuth von Moltke the Elder)
+	- "Everybody has a plan until they get punched in the mouth." (Mike Tyson)
+	- "Plans are worthless, but planning is everything." (Dwight D. Eisenhower)
+-
+- public:: true
