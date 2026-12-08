@@ -1,3 +1,5 @@
+- Source: unknown (not written by Dustin)
+-
 - **Fear**: A call to focus. I need to increase a priority & let go of other things.
 - **Anger**: A call to establish & enforce my boundaries.
 - **Anxiety**: A call to pay attention to something I am ignoring.
