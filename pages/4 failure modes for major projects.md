@@ -1,0 +1,61 @@
+- by Dustin Getz, 2026
+-
+	- The Plan Was Wrong All Along
+	  logseq.order-list-type:: number
+	- Interpersonal conflict
+	  logseq.order-list-type:: number
+	- Nobody agreed on what we were building
+	  logseq.order-list-type:: number
+	- Sponsor drift
+	  logseq.order-list-type:: number
+	- bonus item: External Shocks
+	  logseq.order-list-type:: number
+-
+-
+- **Why this matters:** only 8.5% of major projects finish on budget and on time, and 0.5% also deliver the promised benefits (Flyvbjerg, 16,000+ projects). Failure is the default outcome, and it follows a small number of repeating patterns.
+-
+- ## The plan was wrong all along
+- A wrong plan is the normal condition. Every plan for a major project is wrong somewhere. **The risk is how late you find out.**
+- Kahneman and Tversky named the **planning fallacy** in 1979: **people estimate from the best case for their own project and ignore how similar projects went.** Flyvbjerg's remedy, reference class forecasting, starts from the outcomes of comparable projects and adjusts from there.
+- Since **some wrongness is guaranteed**, the failure mode is better described as **finding out too late**. In most projects that fail this way, **a person on the team saw the problem within weeks**. The information did not travel, because status reporting rewarded green, or because the plan had no early milestone that could visibly fail. Ask: what is the earliest point at which this plan could be proven wrong, and who would tell me?
+-
+- ## Interpersonal conflict
+- Karen Jehn's 1995 study of 105 work groups separated **task conflict (disagreement about the work)** from **relationship conflict (friction between people)**. Relationship conflict is reliably harmful. The evidence on task conflict is mixed. Disagreement about the work (task conflict) is healthy, and its absence is a warning sign. **Teams in artificial harmony ship the wrong thing politely.**
+- **Trust** is what keeps conflict healthy. On a team with high trust, people can argue hard about the work without it becoming personal. Where trust is low, the same argument turns into a fight about people. The damage comes from conflict that has turned personal or gone underground. It shows up as slow reviews, withheld information, and decisions relitigated in side channels.
+- Much of it is not personal at all. A lot of what looks like interpersonal conflict is **misalignment surfacing late**: two people are each defending a different project, and each experiences the other as being difficult.
+-
+- ## Nobody agreed on what we were building
+- PMI's Pulse of the Profession research found that 47% of unsuccessful projects missed their goals because of **poor requirements management**. The mechanism is usually an **illusion of agreement**. Everyone signed off on the same document and each person read a different project into it.
+- This mode often causes the first two. A plan describes one project. If five people each have a different idea of what "done" means, the plan matches at most one of those ideas, and the other four people are working toward something the plan does not describe.
+- It is also the easiest mode to test for. Ask five people on the project to describe, separately, what will exist when the project is finished and who will use it.
+-
+- ## Sponsor drift
+- The project is healthy, but the organization quietly stops caring. Priorities shift. A sponsor who changes roles or leaves the company hands the project to a successor who did not choose it. Nobody cancels the project; it begins to lose every contest for people, budget, and attention, and it starves.
+- Prosci's benchmarking research has ranked active and visible executive sponsorship as the top contributor to the success of change initiatives in every edition since 1998, and lack of it as the top obstacle. John Kotter's guiding coalition makes the same argument from the other direction: **a change effort needs a group with enough power to protect it.**
+- This is the one mode on the list that a team cannot see from the inside. An engineering manager can observe the first three directly. Sponsor drift happens above the project, which makes it a director's problem to detect and manage.
+-
+- ## The common thread
+- All four are information problems. The plan's flaw was known to someone; the conflict was visible to the people in it. **The truth existed somewhere in the organization and did not reach the person who could act on it.**
+- A view of a project changes with altitude. A first-line manager can observe most of these directly. A director or executive sees them only through managers' filtered reports, and by the time a problem survives that filtering it is usually late. **So the senior leader's job is less to spot the risk than to build the channels through which bad news arrives early, and to make sure it is not punished when it does.**
+-
+- ## Bonus: external shocks
+- Reorganizations, budget cuts, market shifts, a pandemic, "AI" — they cannot be prevented.
+- Shocks mostly kill projects that were already fragile.
+- Exposure grows with duration. A project that takes three years gives external shocks three years to arrive, so shorter delivery is the main defense.
+-
+-
+- ## Sources
+- Flyvbjerg, B. and Gardner, D. (2023). *How Big Things Get Done*. Currency. Figures as summarized by the publisher: [https://www.panmacmillan.com/blogs/general/the-worlds-most-successful-big-projects](https://www.panmacmillan.com/blogs/general/the-worlds-most-successful-big-projects)
+- Kahneman, D. and Tversky, A. (1979). "Intuitive Prediction: Biases and Corrective Procedures." *TIMS Studies in Management Science*, 12.
+- Klein, G. (2007). "Performing a Project Premortem." *Harvard Business Review*, September 2007.
+- Jehn, K. A. (1995). "A Multimethod Examination of the Benefits and Detriments of Intragroup Conflict." *Administrative Science Quarterly*, 40(2), 256–282. [https://doi.org/10.2307/2393638](https://doi.org/10.2307/2393638)
+- De Dreu, C. K. W. and Weingart, L. R. (2003). "Task Versus Relationship Conflict, Team Performance, and Team Member Satisfaction: A Meta-Analysis." *Journal of Applied Psychology*, 88(4), 741–749.
+- De Wit, F. R. C., Greer, L. L. and Jehn, K. A. (2012). "The Paradox of Intragroup Conflict: A Meta-Analysis." *Journal of Applied Psychology*, 97, 360–390.
+- Lencioni, P. (2002). *The Five Dysfunctions of a Team*. Jossey-Bass.
+- Edmondson, A. (1999). "Psychological Safety and Learning Behavior in Work Teams." *Administrative Science Quarterly*, 44(2), 350–383.
+- Project Management Institute. "Requirements Management: Core Competency for Project and Program Success." Pulse of the Profession. [https://www.pmi.org/learning/thought-leadership/pulse/core-competency-project-program-success](https://www.pmi.org/learning/thought-leadership/pulse/core-competency-project-program-success)
+- Prosci. "Best Practices in Change Management." [https://www.prosci.com/resources/articles/change-management-best-practices](https://www.prosci.com/resources/articles/change-management-best-practices)
+- Kotter, J. (1996). *Leading Change*. Harvard Business School Press.
+- Cagan, M. "Product Risk Taxonomies." Silicon Valley Product Group. [https://svpg.com/product-risk-taxonomies](https://svpg.com/product-risk-taxonomies)
+- Bryar, C. and Carr, B. (2021). *Working Backwards*. St. Martin's Press.
+- Skelton, M. and Pais, M. (2019). *Team Topologies*. IT Revolution.

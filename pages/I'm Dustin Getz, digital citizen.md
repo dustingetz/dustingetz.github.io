@@ -44,6 +44,7 @@
 -
 -
 - ## How to start a startup (and succeed)
+	- [[4 failure modes for major projects]]
 	- [[Aphorisms for Product Management]]
 	- [[Model: Previously Unknown Axiom]]
 	- [[The Feedback Protocol]]
