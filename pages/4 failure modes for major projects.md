@@ -12,11 +12,11 @@
 	  logseq.order-list-type:: number
 -
 -
-- **Why this matters:** only 8.5% of major projects finish on budget and on time, and 0.5% also deliver the promised benefits (Flyvbjerg, 16,000+ projects). Failure is the default outcome, and it follows a small number of repeating patterns.
+- **Why this matters:** only 8.5% of major projects finish on budget and on time, and 0.5% also deliver the promised benefits (Flyvbjerg 2023). Failure is the default outcome, and it follows a small number of repeating patterns.
 -
 - ## The plan was wrong all along
 - A wrong plan is the normal condition. Every plan for a major project is wrong somewhere. **The risk is how late you find out.**
-- Kahneman and Tversky named the **planning fallacy** in 1979: **people estimate from the best case for their own project and ignore how similar projects went.** Flyvbjerg's remedy, reference class forecasting, starts from the outcomes of comparable projects and adjusts from there.
+- Kahneman and Tversky named the **planning fallacy** in 1979: **people estimate from the best case for their own project and ignore how similar projects went.** Flyvbjerg's remedy, **reference class forecasting**, starts from the outcomes of comparable projects and adjusts from there.
 - Since **some wrongness is guaranteed**, the failure mode is better described as **finding out too late**. In most projects that fail this way, **a person on the team saw the problem within weeks**. The information did not travel, because status reporting rewarded green, or because the plan had no early milestone that could visibly fail. Ask: what is the earliest point at which this plan could be proven wrong, and who would tell me?
 -
 - ## Interpersonal conflict
